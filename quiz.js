@@ -52,7 +52,18 @@
   .qz-act .qz-btn{text-decoration:none;display:inline-flex;align-items:center}\
   .qz-act a.alt{font-size:14px;color:#7d5f22;border-bottom:1px solid rgba(125,95,34,.4);padding-bottom:2px}\
   .qz-again{margin-top:22px;font:inherit;font-size:14px;color:rgba(42,34,26,.55);background:none;border:0;cursor:pointer;border-bottom:1px solid rgba(42,34,26,.2);padding:4px 2px}\
-  .qz-priv{margin-top:22px;font-size:14px;line-height:1.65;color:rgba(42,34,26,.5)}';
+  .qz-priv{margin-top:22px;font-size:14px;line-height:1.65;color:rgba(42,34,26,.5)}\
+  .qz-lead{margin-top:18px;background:#fff;border:1px solid rgba(42,34,26,.13);padding:24px 28px}\
+  .qz-lead h4{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:19px;margin:0 0 6px;color:#2a221a}\
+  .qz-lead-sub{margin:0 0 16px;font-size:15px;line-height:1.6;color:rgba(42,34,26,.66)}\
+  .qz-f{margin-bottom:12px}\
+  .qz-f label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7d5f22;margin-bottom:6px}\
+  .qz-f label span{color:#a07b32}\
+  .qz-f input{width:100%;font:inherit;font-size:16px;color:#2a221a;background:#fffaf0;border:1px solid rgba(42,34,26,.18);padding:12px 14px}\
+  .qz-f input:focus{outline:2px solid #a07b32;outline-offset:1px;background:#fff}\
+  .qz-err{margin:4px 0 12px;font-size:15px;line-height:1.5;color:#8c2f1d}\
+  .qz-sent h4{margin-bottom:8px}\
+  .qz-sent p{margin:0;font-size:16px;line-height:1.7;color:rgba(42,34,26,.75)}';
 
   var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
 
@@ -171,24 +182,67 @@
         L.push('', 'WHAT STOOD OUT');
         flags.forEach(function (f) { L.push(' - ' + plain(f[0])); });
       }
-      L.push('', 'Please contact me:', 'Name:', 'Best number:', 'Best time to reach me:', '');
       return L.join('\n');
     }
-    var body = transcript(true);
-    // some mail clients truncate long mailto links; drop the question text before the answers
-    if (encodeURIComponent(body).length > 1800) body = transcript(false);
-
-    h += '<div class="qz-act"><a class="qz-btn" href="mailto:service@my360wealth.com?subject=' +
-         encodeURIComponent(plain(CFG.subject) + ' \u2014 ' + plain(band.title)) + '&body=' +
-         encodeURIComponent(body) +
-         '">' + CFG.cta + '</a><a class="alt" href="tel:8185474720">or call 818.547.4720</a></div>';
+    h += '<form class="qz-lead" novalidate>' +
+         '<h4>Send me my result</h4>' +
+         '<p class="qz-lead-sub">Tell us where to send it and we will follow up to arrange a short conversation.</p>' +
+         '<div class="qz-f"><label for="qz-nm">Name <span>*</span></label><input id="qz-nm" type="text" name="name" autocomplete="name" required></div>' +
+         '<div class="qz-f"><label for="qz-em">Email <span>*</span></label><input id="qz-em" type="email" name="email" autocomplete="email" required></div>' +
+         '<div class="qz-f"><label for="qz-ph">Phone <span>*</span></label><input id="qz-ph" type="tel" name="phone" autocomplete="tel" required></div>' +
+         '<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">' +
+         '<p class="qz-err" hidden role="alert"></p>' +
+         '<div class="qz-act"><button type="submit" class="qz-btn">' + CFG.cta + '</button>' +
+         '<a class="alt" href="tel:8185474720">or call 818.547.4720</a></div>' +
+         '</form>';
     h += '<button type="button" class="qz-again">Start over</button>';
-    h += '<p class="qz-priv">Your answers stay in this browser. Nothing is sent to My 360 Wealth unless you choose to send it. ' +
+    h += '<p class="qz-priv">Your answers stay in this browser until you send them. Submitting the form above sends your answers and contact details to My 360 Wealth. ' +
          'This is a general educational tool, not personalised investment, tax or legal advice, and it does not take your full circumstances into account.</p>';
 
     form.style.display = 'none'; bar.style.width = '100%';
     res.innerHTML = h; res.classList.add('on'); res.focus();
     mount.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    var lead = res.querySelector('.qz-lead');
+    if (lead) {
+      lead.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var err = lead.querySelector('.qz-err');
+        var btn = lead.querySelector('button[type=submit]');
+        var nm = lead.querySelector('#qz-nm').value.trim();
+        var em = lead.querySelector('#qz-em').value.trim();
+        var ph = lead.querySelector('#qz-ph').value.trim();
+        function fail(m) { err.hidden = false; err.textContent = m; }
+        err.hidden = true;
+        if (!nm) { return fail('Please add your name.'); }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) { return fail('Please check the email address.'); }
+        if (ph.replace(/\D/g, '').length < 7) { return fail('Please add a phone number we can reach you on.'); }
+        var fd = new FormData();
+        fd.append('name', nm);
+        fd.append('email', em);
+        fd.append('phone', ph);
+        fd.append('_subject', plain(CFG.subject) + ' \u2014 ' + plain(band.title));
+        fd.append('service', plain(CFG.service));
+        fd.append('result', plain(band.title));
+        fd.append('questionnaire', transcript(true));
+        fd.append('page', location.href);
+        btn.disabled = true; btn.textContent = 'Sending\u2026';
+        fetch('https://formspree.io/f/maewebwe', {
+          method: 'POST', body: fd, headers: { 'Accept': 'application/json' }
+        }).then(function (r) {
+          if (!r.ok) throw new Error('bad response');
+          lead.className = 'qz-lead qz-sent';
+          lead.innerHTML = '';
+          var ttl = document.createElement('h4');
+          ttl.textContent = 'Thank you, ' + nm.split(' ')[0] + '.';
+          var msg = document.createElement('p');
+          msg.textContent = 'Your result is on its way to our office. We will be in touch shortly, and you are welcome to call 818.547.4720 in the meantime.';
+          lead.appendChild(ttl); lead.appendChild(msg);
+        }).catch(function () {
+          btn.disabled = false; btn.textContent = CFG.cta;
+          fail('That did not send. Please call 818.547.4720 or email service@my360wealth.com and we will pick it up from there.');
+        });
+      });
+    }
     res.querySelector('.qz-again').addEventListener('click', function () {
       res.classList.remove('on'); res.innerHTML = ''; form.style.display = ''; answers = {};
       mount.querySelectorAll('.qz-opt.sel').forEach(function (x) { x.classList.remove('sel'); x.setAttribute('aria-pressed', 'false'); });
