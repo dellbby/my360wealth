@@ -157,7 +157,7 @@
         <a class="portal-link" href="https://www.fidelity.com/PASclient" target="_blank" rel="noopener"><img class="portal-logo" src="/assets/logos/fidelity.png" alt="Fidelity" /><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
         <a class="portal-link" href="https://accountview.lpl.com/web/login" target="_blank" rel="noopener"><img class="portal-logo" src="/assets/logos/lplfinancial.png" alt="LPL Financial" /><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
       </div>
-      <p class="portal-note" style="font-size: 11px; line-height: 1.6;"><strong>PLEASE NOTE:</strong> The information being provided is strictly as a courtesy. When you link to any of the websites provided here, you are leaving this website. We make no representation as to the completeness or accuracy of information provided at these websites. Nor is the company liable for any direct or indirect technical or system issues or any consequences arising out of your access to or your use of third-party technologies, websites, information and programs made available through this website. When you access one of these websites, you are leaving our website and assume total responsibility and risk for your use of the websites you are linking to.</p>
+      <p class="portal-note" style="font-size: 12px; line-height: 1.6;"><strong>PLEASE NOTE:</strong> The information being provided is strictly as a courtesy. When you link to any of the websites provided here, you are leaving this website. We make no representation as to the completeness or accuracy of information provided at these websites. Nor is the company liable for any direct or indirect technical or system issues or any consequences arising out of your access to or your use of third-party technologies, websites, information and programs made available through this website. When you access one of these websites, you are leaving our website and assume total responsibility and risk for your use of the websites you are linking to.</p>
     </div>
     <div class="portal-panel" id="portalPanel-k401" role="tabpanel">
       <div class="portal-grid">
@@ -178,7 +178,7 @@
         <a class="portal-link portal-placeholder" href="https://login.standard.com/" target="_blank" rel="noopener"><img class="portal-logo" src="/assets/logos/standard.png" alt="The Standard" /><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
         <a class="portal-link portal-placeholder" href="https://my.guideline.com" target="_blank" rel="noopener"><img class="portal-logo" src="/assets/logos/gusto_guideline.png" alt="Gusto by Guideline" /><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
       </div>
-      <p class="portal-note" style="font-size: 11px; line-height: 1.6;"><strong>PLEASE NOTE:</strong> The information being provided is strictly as a courtesy. When you link to any of the websites provided here, you are leaving this website. We make no representation as to the completeness or accuracy of information provided at these websites. Nor is the company liable for any direct or indirect technical or system issues or any consequences arising out of your access to or your use of third-party technologies, websites, information and programs made available through this website. When you access one of these websites, you are leaving our website and assume total responsibility and risk for your use of the websites you are linking to.</p>
+      <p class="portal-note" style="font-size: 12px; line-height: 1.6;"><strong>PLEASE NOTE:</strong> The information being provided is strictly as a courtesy. When you link to any of the websites provided here, you are leaving this website. We make no representation as to the completeness or accuracy of information provided at these websites. Nor is the company liable for any direct or indirect technical or system issues or any consequences arising out of your access to or your use of third-party technologies, websites, information and programs made available through this website. When you access one of these websites, you are leaving our website and assume total responsibility and risk for your use of the websites you are linking to.</p>
     </div>
   </div>
 </div>
@@ -219,7 +219,7 @@
   
   
   .dropdown-col { display: flex; flex-direction: column; gap: 8px; }
-  .dropdown-head { font-family: var(--font-heading); font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); padding-bottom: 6px; border-bottom: 1px solid rgba(201,169,116,0.25); margin-bottom: 4px; }
+  .dropdown-head { font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); padding-bottom: 6px; border-bottom: 1px solid rgba(201,169,116,0.25); margin-bottom: 4px; }
   .dropdown a { color: rgba(243,238,226,0.85); font-size: 14px; letter-spacing: 0; text-transform: none; padding: 4px 0; transition: color 0.2s; }
   .dropdown a:hover { color: var(--gold); }
 
@@ -228,22 +228,22 @@
   /* padding was 0, which cancelled .container's 24px gutter and left the
      BrokerCheck badge flush against the window edge, reading as cut off. */
   .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 100%; min-height: 0; padding: 0 24px; gap: 12px; flex-wrap: nowrap; }
-  .topbar-meta { display: none; align-items: center; gap: 14px; font-size: 11px; color: rgba(243,238,226,0.55); }
+  .topbar-meta { display: none; align-items: center; gap: 14px; font-size: 12px; color: rgba(243,238,226,0.55); }
   @media (min-width: 768px) { .topbar-meta { display: flex; } }
   .topbar-link { display: inline-flex; align-items: center; gap: 6px; color: rgba(243,238,226,0.55); transition: color 0.2s; }
   .topbar-link:hover { color: var(--cream); }
   .topbar-sep { color: rgba(243,238,226,0.2); }
   .topbar-actions { display: flex; align-items: center; gap: 14px; margin-left: auto; flex-shrink: 0; }
-  .topbar-portals { font-size: 11px; color: rgba(243,238,226,0.65); letter-spacing: 0.12em; text-transform: uppercase; transition: color 0.2s; }
+  .topbar-portals { font-size: 12px; color: rgba(243,238,226,0.65); letter-spacing: 0.12em; text-transform: uppercase; transition: color 0.2s; }
   .topbar-portals:hover { color: var(--gold); }
-  .topbar-cta { height: 30px; padding: 0 16px; font-size: 11px; }
+  .topbar-cta { height: 30px; padding: 0 16px; font-size: 12px; }
   /* Hide Schedule button from topbar on mobile — it's already in the mobile menu */
   @media (max-width: 767px) { .topbar-cta { display: none; } }
   /* Narrow phones: shrink badge + Client Portals so both stay inside the frame */
   @media (max-width: 430px) {
     .container.topbar-inner { padding-left: 14px; padding-right: 14px; gap: 8px; }
     .bc-badge img { height: 18px; }
-    .topbar-portals { font-size: 11px; letter-spacing: 0.06em; }
+    .topbar-portals { font-size: 12px; letter-spacing: 0.06em; }
   }
   /* Push main nav down to clear the top bar */
   .nav { top: 42px !important; }
@@ -257,7 +257,7 @@
   @media (min-width: 1100px) { .logo-img { height: 88px; } .nav.scrolled .logo-img { height: 50px; } }
 
   /* Compliance bar (FINRA BrokerCheck) — static, scrolls with the page */
-  .compliance-bar { position: relative; z-index: 52; background: #0a0907; border-bottom: 1px solid rgba(255,255,255,0.05); padding: 7px 0; text-align: center; font-size: 11px; color: #d9d3c4; line-height: 1.4; }
+  .compliance-bar { position: relative; z-index: 52; background: #0a0907; border-bottom: 1px solid rgba(255,255,255,0.05); padding: 7px 0; text-align: center; font-size: 12px; color: #d9d3c4; line-height: 1.4; }
   .compliance-bar a { color: #c9a974; text-decoration: underline; }
   .compliance-bar a:hover { color: #d8bb8a; }
 
@@ -267,7 +267,7 @@
   .portal-close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; color: rgba(243,238,226,0.78); background: none; border: none; cursor: pointer; transition: color 0.2s; }
   .portal-close:hover { color: #f3eee2; }
   .portal-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 28px; }
-  .portal-tab { padding: 14px 8px; background: none; border: 1px solid transparent; color: rgba(243,238,226,0.5); font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; cursor: pointer; transition: color 0.2s, border-color 0.2s; font-family: inherit; }
+  .portal-tab { padding: 14px 8px; background: none; border: 1px solid transparent; color: rgba(243,238,226,0.5); font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase; cursor: pointer; transition: color 0.2s, border-color 0.2s; font-family: inherit; }
   .portal-tab.active { color: #c9a974; border-color: #c9a974; }
   .portal-panel { display: none; }
   .portal-panel.active { display: block; }
@@ -280,7 +280,7 @@
   .portal-link:hover svg { color: #c9a974; }
   /* fixed box + contain: each trimmed wordmark fills the box on its longer axis */
   .portal-logo { width: 200px; height: 76px; object-fit: contain; object-position: left center; display: block; }
-  .portal-logo-text { height: 76px; display: flex; align-items: center; font-size: 16px; letter-spacing: 0.02em; color: #f3eee2; }
+  .portal-logo-text { height: 76px; display: flex; align-items: center; font-size: 14px; letter-spacing: 0.02em; color: #f3eee2; }
   /* Client Login: the two primary platforms lead, the custodians sit under them */
   #portalPanel-client .portal-link.portal-wide { padding: 26px 28px; }
   #portalPanel-client .portal-link.portal-wide .portal-logo { width: 270px; height: 104px; }
@@ -294,7 +294,7 @@
   .topbar-portals, .btn-gold.topbar-cta { font-size: 14px; }
   .nav-links a { font-size: 14px; }
   .dropdown-col a { font-size: 14px; }
-  .dropdown-head { font-size: 11px; }
+  .dropdown-head { font-size: 12px; }
   .footer-links a, .footer-brand p, .footer-contact p, .footer-contact a { font-size: 14px; }
   /* Tighter footer link lists — the Services column runs long, and the old
      22.5px line-height plus 5px padding plus 8px gap made the footer ~1300px tall. */
@@ -312,13 +312,13 @@
     .footer-links-2col { display: block; column-count: 2; column-gap: 26px; }
     .footer-links-2col a { break-inside: avoid; }
   }
-  .footer-head { font-size: 11px; }
+  .footer-head { font-size: 12px; }
   .footer-bottom, .footer-disc { font-size: 14px; line-height: 1.65; }
   .portal-link .portal-logo-text { font-size: 14px; }
-  .portal-note { color: rgba(243,238,226,0.55); font-size: 11px; line-height: 1.6; margin: 24px 0 0; }
+  .portal-note { color: rgba(243,238,226,0.55); font-size: 12px; line-height: 1.6; margin: 24px 0 0; }
 
   /* Services dropdown — View All footer */
-  .dropdown-foot { grid-column: 1 / -1; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(201,169,116,0.25); display: flex; align-items: center; justify-content: flex-end; gap: 6px; color: var(--gold) !important; font-size: 11px !important; letter-spacing: 0.18em !important; text-transform: uppercase !important; font-weight: 500; transition: color 0.2s; }
+  .dropdown-foot { grid-column: 1 / -1; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(201,169,116,0.25); display: flex; align-items: center; justify-content: flex-end; gap: 6px; color: var(--gold) !important; font-size: 12px !important; letter-spacing: 0.18em !important; text-transform: uppercase !important; font-weight: 500; transition: color 0.2s; }
   .dropdown-foot:hover { color: var(--gold-light) !important; }
   .dropdown-foot span { font-size: 14px; }
 
@@ -333,7 +333,7 @@
      with a visible space between each disclosure block. */
   .disclaimers { gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(243,238,226,0.7); }
   .disclaimers p { margin: 0; }
-  .disclaimers .meta { font-size: 11px; }
+  .disclaimers .meta { font-size: 12px; }
 
   /* Mobile menu: allow scrolling so the Schedule button + contact info are always reachable on short screens */
   .menu-overlay { overflow-y: auto; -webkit-overflow-scrolling: touch; }
@@ -380,7 +380,7 @@
 
   /* uppercase labels: 12px is legible at this tracking and any larger
      breaks the nav and footer column widths */
-  .dropdown-head, .footer-head, .dropdown-foot { font-size: 11px; letter-spacing: .16em; }
+  .dropdown-head, .footer-head, .dropdown-foot { font-size: 12px; letter-spacing: .16em; }
 </style>
 
 <script>
