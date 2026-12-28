@@ -523,6 +523,119 @@
 <meta name="twitter:description" content="CEPA-certified exit planning for business owners in Glendale and Los Angeles - valuation, readiness, the transaction, and the proceeds afterward." />
 <meta name="twitter:image" content="https://www.my360wealth.com/images/og-image.png" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a CEPA?", "acceptedAnswer": {"@type": "Answer", "text": "Certified Exit Planning Advisor \u2014 a credential from the Exit Planning Institute focused on preparing a business and its owner for a transition, covering value growth, readiness, and the personal and financial planning around a sale."}}, {"@type": "Question", "name": "How early should we start?", "acceptedAnswer": {"@type": "Answer", "text": "Most meaningful tax and estate planning has to be in place well before a letter of intent. Three to five years gives real room; one year still helps; after a signed LOI the options narrow sharply."}}, {"@type": "Question", "name": "Is your valuation an appraisal?", "acceptedAnswer": {"@type": "Answer", "text": "No. Our business valuation and exit planning work is educational and planning in nature. It is not an appraisal, a fairness opinion, or a solicitation to buy or sell a business."}}, {"@type": "Question", "name": "What if I\u2019m not sure I want to sell?", "acceptedAnswer": {"@type": "Answer", "text": "That is the usual starting point. Understanding what the business is worth, and what would have to be true to sell it well, is useful whether or not you ever do."}}]}</script>
+<style>
+  /* ===== Business Value & Exit Planning page ===== */
+  .bv-eyebrow,.bv-kicker{color:#7d5f22;letter-spacing:.28em;text-transform:uppercase;font-size:11px;font-weight:700;margin:0 0 14px}
+  .bv-kicker.dk{color:var(--gold)}
+  .bv-h1{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(34px,4.6vw,46px);line-height:1.1;color:#2a221a;margin:0 0 18px}
+  .bv-h2{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.18;color:#2a221a;margin:0 0 14px}
+  .bv-h2.dk{color:var(--cream)}
+  .bv-lede,.bv-sub{font-size:16.5px;line-height:1.75;color:rgba(42,34,26,.78);margin:0 0 22px;max-width:62ch}
+  .bv-sub.dk{color:var(--cream-50)}
+  .bv-sec{color:#2a221a}
+  .bv-band{background:#f6f1e6}
+
+  /* hero */
+  .bv-hero{background:#fdfaf3;padding:52px 0 56px;border-bottom:1px solid rgba(42,34,26,.1)}
+  .bv-hero-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:44px;align-items:center}
+  .bv-hero-copy{display:flex;gap:24px}
+  .bv-rule{flex:0 0 3px;background:linear-gradient(#a07b32,rgba(160,123,50,.15));border-radius:2px}
+  .bv-pills{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 24px}
+  .bv-pills span{border:1px solid rgba(160,123,50,.4);color:#7d5f22;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:7px 13px;background:#fff}
+  .bv-actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .bv-cta{height:44px;padding:0 24px}
+  .bv-ghost{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7d5f22;border-bottom:1px solid rgba(125,95,34,.4);padding-bottom:3px}
+  .bv-gauge-card{background:#17130f;padding:26px 26px 20px}
+  .bv-gauge{width:100%;height:auto;display:block}
+  .bv-gauge-ends{display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream-30);margin-top:-6px;padding:0 10px}
+  .bv-gauge-cap{margin:12px 0 0;text-align:center;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
+
+  /* stats */
+  .bv-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  .bv-stat{background:#fff;border:1px solid rgba(42,34,26,.11);border-top:3px solid #a07b32;padding:24px 22px}
+  .bv-stat .n{font-family:var(--font-heading),Georgia,serif;font-size:40px;line-height:1;color:#a07b32;margin-bottom:12px}
+  .bv-stat p{margin:0;font-size:14.5px;line-height:1.6;color:rgba(42,34,26,.72)}
+
+  /* gaps */
+  .bv-gaps{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+  .bv-card{background:#fff;border:1px solid rgba(42,34,26,.11);padding:26px 28px}
+  .bv-card h3{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:20px;color:#2a221a;margin:0 0 8px}
+  .bv-card-p{margin:0 0 20px;font-size:15px;line-height:1.65;color:rgba(42,34,26,.72)}
+  .bv-wg{display:flex;gap:26px;align-items:flex-end;min-height:190px}
+  .bv-wg-col{flex:0 0 118px;text-align:center}
+  .bv-wg-cap{margin:0 0 8px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(42,34,26,.6);font-weight:700}
+  .bv-wg-stack{display:flex;flex-direction:column;height:168px;justify-content:flex-end}
+  .bv-wg-goal{flex:1;background:#2f2619;color:#f3eee2;font-family:var(--font-heading),Georgia,serif;font-size:19px;display:grid;place-items:center}
+  .bv-wg-gap{flex:1;border:1.5px dashed #a07b32;background:#fffaf0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:6px}
+  .bv-wg-gap b{font-size:9.5px;letter-spacing:.1em;color:#7d5f22}
+  .bv-wg-gap span{font-family:var(--font-heading),Georgia,serif;font-size:19px;color:#a07b32}
+  .bv-wg-gap em{font-style:normal;font-size:11px;line-height:1.3;color:rgba(42,34,26,.6)}
+  .bv-wg-out{flex:0 0 42px;background:#d8c19b;display:grid;place-items:center;font-size:12px;font-weight:600;color:#2a221a}
+  .bv-vg{margin:4px 0 0}
+  .bv-vg-row{display:grid;grid-template-columns:132px 1fr;gap:14px;align-items:center;margin:16px 0}
+  .bv-vg-lab b{display:block;font-size:14.5px;color:#2a221a}
+  .bv-vg-lab span{display:block;font-size:12px;color:rgba(42,34,26,.6);margin-top:2px}
+  .bv-vg-track{background:rgba(42,34,26,.05);height:34px}
+  .bv-vg-bar{height:100%;display:flex;align-items:center;justify-content:flex-end;padding-right:11px;font-family:var(--font-heading),Georgia,serif;font-size:16px}
+  .bv-vg-bar.a{background:#cdb896;color:#2a221a}
+  .bv-vg-bar.b{background:#a07b32;color:#fffaf0}
+  .bv-callout{margin-top:20px;background:#fffaf0;border-left:3px solid #a07b32;padding:14px 18px;font-size:14.5px;line-height:1.6;color:rgba(42,34,26,.82)}
+  .bv-note{margin:12px 0 0;font-size:12px;color:rgba(42,34,26,.5)}
+
+  /* five stages */
+  .bv-dark{background:#17130f;padding:76px 0}
+  .bv-dark-foot{margin:34px 0 0;font-size:14px;line-height:1.6;color:var(--cream-30);border-top:1px solid rgba(243,238,226,.1);padding-top:18px}
+  .bv-stages{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end;margin-top:28px}
+  .bv-bars{display:flex;align-items:flex-end;gap:14px;height:240px}
+  .bv-bar{flex:1;height:var(--h);background:linear-gradient(#c9a974,#8a6a2b);position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px}
+  .bv-bar i{font-style:normal;font-family:var(--font-heading),Georgia,serif;font-size:17px;color:#17130f}
+  .bv-bar .lb{position:absolute;top:-19px;left:0;right:0;text-align:center;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cream-30);font-weight:700}
+  .bv-steps{list-style:none;margin:0;padding:0}
+  .bv-steps li{display:flex;gap:14px;padding:11px 0;border-top:1px solid rgba(243,238,226,.1)}
+  .bv-steps li:first-child{border-top:0}
+  .bv-steps .n{flex:0 0 26px;height:26px;border:1px solid var(--gold-40);color:var(--gold);display:grid;place-items:center;font-size:12px}
+  .bv-steps b{display:block;font-size:15.5px;color:var(--cream);font-weight:600;margin-bottom:2px}
+  .bv-steps p{margin:0;font-size:14px;line-height:1.6;color:var(--cream-40)}
+
+  /* 4 Cs */
+  .bv-4c{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+  .bv-c{background:#fff;border:1px solid rgba(42,34,26,.11);border-top:2px solid #a07b32;padding:22px 20px}
+  .bv-c h4{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:18px;color:#2a221a;margin:0 0 7px}
+  .bv-c p{margin:0;font-size:14px;line-height:1.6;color:rgba(42,34,26,.7)}
+  .bv-4c-foot{margin:22px 0 0;font-size:15px;line-height:1.65;color:rgba(42,34,26,.78)}
+  .bv-4c-foot b{color:#a07b32}
+
+  /* check-up */
+  .bv-checkup{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+  .bv-walk{background:#17130f;padding:28px 30px}
+  .bv-walk h3{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:20px;color:var(--cream);margin:0 0 14px}
+  .bv-walk ul{margin:0;padding:0;list-style:none}
+  .bv-walk li{position:relative;padding:8px 0 8px 18px;font-size:14.5px;line-height:1.6;color:var(--cream-50);border-top:1px solid rgba(243,238,226,.08)}
+  .bv-walk li:first-child{border-top:0}
+  .bv-walk li::before{content:"";position:absolute;left:0;top:16px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+  .bv-ready{background:#fff;border:1px solid rgba(42,34,26,.11);padding:28px 30px}
+  .bv-ready h3{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:20px;color:#2a221a;margin:0 0 14px}
+  .bv-chk{margin:0;padding:0;list-style:none}
+  .bv-chk li{position:relative;padding:9px 0 9px 28px;font-size:14.5px;line-height:1.55;color:rgba(42,34,26,.78)}
+  .bv-chk li::before{content:"";position:absolute;left:0;top:11px;width:14px;height:14px;border:1px solid rgba(42,34,26,.35);background:#fffaf0}
+  .bv-chk-foot{margin:14px 0 0;border-left:3px solid #a07b32;background:#fffaf0;padding:10px 14px;font-size:13.5px;color:rgba(42,34,26,.7)}
+
+  .bv-foot-notes{font-size:11.5px;line-height:1.7;color:rgba(42,34,26,.55);margin:0;border-top:1px solid rgba(42,34,26,.1);padding-top:18px}
+
+  @media(max-width:900px){
+    .bv-hero-grid,.bv-gaps,.bv-stages,.bv-checkup{grid-template-columns:1fr}
+    .bv-stats{grid-template-columns:1fr}
+    .bv-4c{grid-template-columns:1fr 1fr}
+    .bv-stages{gap:30px}
+  }
+  @media(max-width:600px){
+    .bv-4c{grid-template-columns:1fr}
+    .bv-wg{gap:16px}
+    .bv-wg-col{flex:1}
+    .bv-vg-row{grid-template-columns:1fr;gap:6px}
+    .bv-bars{height:180px;gap:8px}
+  }
+</style>
 </head>
 <body>
 <div id="site-nav"></div>
@@ -535,91 +648,296 @@
         <meta itemprop="position" content="1" />
       </li>
       <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-        <a href="/practices.html" itemprop="item"><span itemprop="name">Practices</span></a>
+        <a href="/practices.html" itemprop="item"><span itemprop="name">Services</span></a>
         <meta itemprop="position" content="2" />
       </li>
       <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-        <span itemprop="name" aria-current="page">Exit Planning for Business Owners</span>
+        <span itemprop="name" aria-current="page">Business Value &amp; Exit Planning</span>
         <meta itemprop="item" content="https://www.my360wealth.com/services/exit-planning.html" />
         <meta itemprop="position" content="3" />
       </li>
     </ol>
   </div>
 </nav>
-  <section class="hb-bar">
-    <div class="hb-bar-inner">
-      <div class="hb-bar-rule"></div>
-      <div class="hb-bar-content">
-        <p class="hb-bar-eyebrow">Business Owners &nbsp;&middot;&nbsp; CEPA</p>
-        <h1 class="hb-bar-title">Exit Planning for Business Owners</h1>
-        <p class="hb-bar-desc">For most owners the business isn&rsquo;t part of the balance sheet &mdash; it is the balance sheet. Decades of work, most of your family&rsquo;s wealth and much of your identity sit in a single illiquid asset you can convert to cash exactly once. Nearly everything that determines what you keep is decided years before a buyer is in the room.</p>
-        <div class="hb-bar-actions">
-          <a class="btn-gold" href="../contact.html">Schedule a Consultation</a>
-          <a href="../index.html#services" class="ghost">All Services</a>
+
+<!-- ===== HERO ===== -->
+<section class="bv-hero">
+  <div class="container-narrow">
+    <div class="bv-hero-grid">
+      <div class="bv-hero-copy">
+        <div class="bv-rule"></div>
+        <div class="bv-hero-text">
+          <p class="bv-eyebrow">Business &amp; Employers</p>
+          <h1 class="bv-h1">Business Value &amp; Exit Planning</h1>
+          <p class="bv-lede">You know what your home is worth. Do you know what your business is worth? For most owners, it&rsquo;s their largest asset and the engine of their retirement, yet its value often goes unchecked until it&rsquo;s time to sell. We help you know your value, grow it and protect it all along the way. As a Certified Exit Planning Advisor (CEPA), we bring a structured, credentialed approach to building a business that&rsquo;s worth more, whether you sell next year or never.</p>
+          <div class="bv-pills">
+            <span>Know Your Value</span><span>Grow Your Value</span><span>Own Your Future</span>
+          </div>
+          <div class="bv-actions">
+            <a class="btn-gold bv-cta" href="../contact.html">Schedule a Business Value Check-Up</a>
+            <a href="../practices.html" class="bv-ghost">All Services</a>
+          </div>
+        </div>
+      </div>
+      <div class="bv-gauge-card">
+        <svg class="bv-gauge" viewBox="0 0 260 150" role="img" aria-label="A gauge showing business value today with room to grow toward its potential">
+          <path d="M26 128 A104 104 0 0 1 234 128" fill="none" stroke="#3a332b" stroke-width="16" stroke-linecap="round"/>
+          <path d="M26 128 A104 104 0 0 1 234 128" fill="none" stroke="#c9a974" stroke-width="16" stroke-linecap="round" stroke-dasharray="196 400"/>
+          <line x1="130" y1="128" x2="186" y2="62" stroke="#f3eee2" stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="130" cy="128" r="7" fill="#f3eee2"/>
+        </svg>
+        <div class="bv-gauge-ends"><span>Today</span><span>Potential</span></div>
+        <p class="bv-gauge-cap">Your Business Value</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WORTH KNOWING ===== -->
+<section class="section bv-sec">
+  <div class="container-narrow">
+    <div class="reveal">
+      <p class="bv-kicker">Worth Knowing</p>
+      <h2 class="bv-h2">It&rsquo;s not just about the exit.</h2>
+      <p class="bv-sub">Owners who know their numbers make better decisions today: where to invest, who to hire, when to step back. Think of it as a regular check on your largest asset, not a one-time appraisal at the finish line.</p>
+      <div class="bv-stats">
+        <div class="bv-stat"><div class="n">~80%</div><p>of a business owner&rsquo;s net worth is typically tied up in the business.<sup>1</sup></p></div>
+        <div class="bv-stat"><div class="n">59%</div><p>of owners have no written plan for their life after the business.<sup>2</sup></p></div>
+        <div class="bv-stat"><div class="n">85%</div><p>of small business owners still work while on vacation.<sup>3</sup></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== THE TWO GAPS ===== -->
+<section class="section bv-sec bv-band">
+  <div class="container-narrow">
+    <div class="reveal">
+      <p class="bv-kicker">Know Where You Stand</p>
+      <h2 class="bv-h2">Your wealth gap and your value gap.</h2>
+      <p class="bv-sub">Two numbers tell you what your business needs to do for you, and how far it is from doing it.</p>
+      <div class="bv-gaps">
+
+        <div class="bv-card">
+          <h3>The wealth gap</h3>
+          <p class="bv-card-p">What you need to live the life you want, minus what you have outside the business. What&rsquo;s left is the job your business has to do.</p>
+          <div class="bv-wg">
+            <div class="bv-wg-col">
+              <p class="bv-wg-cap">Your wealth goal</p>
+              <div class="bv-wg-stack"><div class="bv-wg-goal">$10M</div></div>
+            </div>
+            <div class="bv-wg-col">
+              <p class="bv-wg-cap">What you have today</p>
+              <div class="bv-wg-stack">
+                <div class="bv-wg-gap"><b>WEALTH GAP</b><span>$8M</span><em>from the business</em></div>
+                <div class="bv-wg-out">$2M outside</div>
+              </div>
+            </div>
+          </div>
+          <div class="bv-callout">So the real question is: is your business worth $8M today? And if not, how do you get it there?</div>
+          <p class="bv-note">Hypothetical example for illustration only.</p>
+        </div>
+
+        <div class="bv-card">
+          <h3>The value gap</h3>
+          <p class="bv-card-p">Two companies, same industry, same $20M in revenue. One runs at best-in-class profit and earns a top multiple. The other is &ldquo;average.&rdquo;</p>
+          <div class="bv-vg">
+            <div class="bv-vg-row">
+              <div class="bv-vg-lab"><b>Average</b><span>10% EBITDA &times; 3.5</span></div>
+              <div class="bv-vg-track"><div class="bv-vg-bar a" style="width:39%"><span>$7M</span></div></div>
+            </div>
+            <div class="bv-vg-row">
+              <div class="bv-vg-lab"><b>Best-in-class</b><span>15% EBITDA &times; 6</span></div>
+              <div class="bv-vg-track"><div class="bv-vg-bar b" style="width:100%"><span>$18M</span></div></div>
+            </div>
+          </div>
+          <div class="bv-callout">That $11M difference is the value gap, and it&rsquo;s built years before a sale, not during one.</div>
+          <p class="bv-note">Hypothetical example for illustration only.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FIVE STAGES ===== -->
+<section class="bv-dark">
+  <div class="container-narrow">
+    <p class="bv-kicker dk">Our Approach</p>
+    <h2 class="bv-h2 dk">Five stages of value maturity.</h2>
+    <p class="bv-sub dk">A clear path from knowing what you have to enjoying what you&rsquo;ve built.</p>
+    <div class="bv-stages">
+      <div class="bv-chart" aria-hidden="true">
+        <div class="bv-bars">
+          <div class="bv-bar" style="--h:26%"><span class="lb">Identify</span><i>1</i></div>
+          <div class="bv-bar" style="--h:42%"><span class="lb">Protect</span><i>2</i></div>
+          <div class="bv-bar" style="--h:58%"><span class="lb">Build</span><i>3</i></div>
+          <div class="bv-bar" style="--h:76%"><span class="lb">Harvest</span><i>4</i></div>
+          <div class="bv-bar" style="--h:96%"><span class="lb">Manage</span><i>5</i></div>
+        </div>
+      </div>
+      <ol class="bv-steps">
+        <li><span class="n">1</span><div><b>Identify</b><p>Know what your business is worth today, and what drives that number.</p></div></li>
+        <li><span class="n">2</span><div><b>Protect</b><p>Guard what you&rsquo;ve built against the 5 D&rsquo;s: Death, Disability, Divorce, Disagreement and Distress.</p></div></li>
+        <li><span class="n">3</span><div><b>Build</b><p>Grow cash flow and improve your multiple by strengthening the business.</p></div></li>
+        <li><span class="n">4</span><div><b>Harvest</b><p>Sell, transition to family or management, or keep building. Your choice, on your timeline.</p></div></li>
+        <li><span class="n">5</span><div><b>Manage</b><p>Keep your business value and personal wealth plan moving together.</p></div></li>
+      </ol>
+    </div>
+    <p class="bv-dark-foot">Like checking your home&rsquo;s value, we revisit your business value regularly, so you can see how it&rsquo;s growing and where to focus next.</p>
+  </div>
+</section>
+
+<!-- ===== THE 4 Cs ===== -->
+<section class="section bv-sec bv-band">
+  <div class="container-narrow">
+    <div class="reveal">
+      <p class="bv-kicker">Where Value Lives</p>
+      <h2 class="bv-h2">The 4 Cs of a valuable business.</h2>
+      <p class="bv-sub">Buyers pay for businesses that can thrive without the owner. Most of that value comes from four intangible capitals.</p>
+      <div class="bv-4c">
+        <div class="bv-c"><h4>Human</h4><p>The right people, motivated, developing and staying.</p></div>
+        <div class="bv-c"><h4>Customer</h4><p>Loyal, recurring and transferable relationships.</p></div>
+        <div class="bv-c"><h4>Structural</h4><p>Documented systems and processes that run without you.</p></div>
+        <div class="bv-c"><h4>Social</h4><p>A culture and brand that draw people in.</p></div>
+      </div>
+      <p class="bv-4c-foot">Up to <b>80% of a company&rsquo;s value</b> can lie in these intangible capitals.<sup>4</sup> Strengthen them, and value follows.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHECK-UP ===== -->
+<section class="section bv-sec">
+  <div class="container-narrow">
+    <div class="reveal">
+      <p class="bv-kicker">Where to Start</p>
+      <h2 class="bv-h2">Your Business Value Check-Up.</h2>
+      <p class="bv-sub">One conversation to see where you stand today. No pressure, and no need to be thinking about selling.</p>
+      <div class="bv-checkup">
+        <div class="bv-walk">
+          <h3>What you&rsquo;ll walk away with</h3>
+          <ul>
+            <li>An estimate of what your business is worth today</li>
+            <li>Your wealth gap, profit gap and value gap</li>
+            <li>How you compare to best-in-class peers in your industry</li>
+            <li>A clear roadmap of steps to grow value</li>
+            <li>A personal wealth plan connected to your business</li>
+          </ul>
+        </div>
+        <div class="bv-ready">
+          <h3>Is your business buyer-ready?</h3>
+          <ul class="bv-chk">
+            <li>My business could run for a month without me.</li>
+            <li>I spend more time working <em>on</em> the business than <em>in</em> it.</li>
+            <li>Our key processes are written down, not just in people&rsquo;s heads.</li>
+            <li>I know what my business is worth and what drives that value.</li>
+            <li>I&rsquo;d be ready if a buyer called tomorrow.</li>
+          </ul>
+          <p class="bv-chk-foot">Check the statements that are true for you.</p>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-<!-- questionnaire -->
-<div id="quiz-mount"></div>
-<script>window.MY360_QUIZ = {"service": "Exit Planning", "kicker": "Exit Readiness", "title": "How ready is the business, and how ready are you?", "blurb": "__NWORD__ questions. At the end you get a plain read on how prepared a transition would be today, and what would need attention first. Nothing is sent to us unless you ask.", "subject": "Exit readiness result", "cta": "Send my result and book a call", "questions": [{"q": "When do you expect to sell or transition the business?", "help": "Your best guess is fine.", "multi": false, "options": [["Already sold or in a signed process", "", 1], ["Within the next two years", "", 5, ["Two years is not long", "Most of the tax and estate work that changes the outcome has to be in place well before a letter of intent."]], ["Two to five years", "", 3], ["Five to ten years", "", 2], ["No plans, or undecided", "", 2, ["No timeline yet", "That is the cheapest moment to build value and options, and the one most owners skip."]]]}, {"q": "Do you know what the business is actually worth?", "help": "Not what you hope, or what someone once offered.", "multi": false, "options": [["Yes — a formal valuation in the last two years", "", 0], ["A reasonable estimate from an adviser", "", 2], ["Only a number a buyer or peer mentioned", "", 4, ["Valuation is second-hand", "A number from a buyer is a negotiating position, not a valuation. Nearly every exit decision depends on this figure."]], ["No, not really", "", 5, ["No valuation", "Almost every decision about timing, tax and structure depends on this number, and it is usually the last one owners get."]]]}, {"q": "Roughly what share of your net worth is tied up in the business?", "help": "Including real estate held for the business.", "multi": false, "options": [["Less than a quarter", "", 0], ["A quarter to a half", "", 2], ["Half to three quarters", "", 4, ["Concentrated", "More than half the family balance sheet depends on one illiquid asset you can only sell once."]], ["More than three quarters", "", 5, ["Heavily concentrated", "Almost the whole family balance sheet sits in an asset that cannot be diversified or easily borrowed against."]]]}, {"q": "Which of these are already in place?", "help": "Choose any that apply.", "multi": true, "options": [["A funded buy-sell agreement", "", -2], ["Clean, reviewed financials for the last three years", "", -2], ["A management team that runs the business without me", "", -2], ["Key employees under retention arrangements", "", -1], ["Pre-sale tax and estate planning already done", "", -3], ["None of these yet", "", 4, ["Nothing structural in place", "These are the items a buyer diligences and the items that cannot be created quickly once a deal is live."]]]}, {"q": "If a credible buyer appeared next month, would you be ready?", "help": "Personally, not just the company.", "multi": false, "options": [["Yes — business and family both", "", 0], ["The business would be. I would not.", "", 3, ["You are the unprepared party", "Owners who have not planned what comes after the sale are the ones most likely to regret the deal, whatever the price."]], ["Neither, honestly", "", 5, ["Not ready on either side", "A rushed process is where value and negotiating leverage quietly leak away."]]]}, {"q": "What made you look at this now?", "help": "The honest answer is the useful one.", "multi": false, "options": [["I received an unsolicited approach or offer", "", 3, ["A live approach", "An approach starts a clock. Almost every option that improves the outcome narrows once a process begins."]], ["A partner, peer or competitor recently sold", "", 2], ["My own timeline — age, health or energy", "", 2, ["A personal timeline", "When the trigger is personal rather than commercial, the business is rarely the thing that has been prepared."]], ["A partner or family situation changed", "", 3, ["Ownership situation changed", "Changes in ownership or family circumstances usually outrun the documents that were meant to cover them."]], ["Nothing in particular — just thinking ahead", "", 0]]}, {"q": "Who advises you on the business today?", "help": "", "multi": false, "options": [["A CPA and an attorney, and they coordinate", "", 0], ["A CPA and an attorney, but separately", "", 2, ["Advisers work separately", "The tax, legal and personal sides of a sale are decided together or they are decided badly."]], ["Mainly my CPA", "", 3], ["Nobody I would call an adviser on this", "", 4, ["No adviser on the transition", "The most expensive decisions of an owner’s life, made without a second opinion."]]]}, {"q": "If something needs fixing, when would you want to start?", "help": "", "multi": false, "options": [["Now", "", 2], ["In the next three to six months", "", 1], ["Sometime this year", "", 1], ["Not sure yet — I want to understand it first", "", 0]]}], "bands": [{"max": 5, "title": "You are in good shape.", "text": "On your answers, the fundamentals are largely in place. The value now is in confirming the tax and estate work is current, and in planning what the proceeds have to do afterward — which is where most of the regret actually shows up."}, {"max": 14, "title": "Close, with real gaps to fix.", "text": "There is a workable foundation here, but specific pieces would slow or discount a transaction. Most of what stood out below is fixable in the time you have, provided it starts now rather than after a buyer appears."}, {"max": 99, "title": "There is meaningful work to do first.", "text": "Your answers point to a business and an owner who are not yet ready for a transition. That is not unusual and it is not bad news — almost everything that determines what you keep is decided in the years before a buyer is in the room, and you still have those years."}]};</script>
-<script src="../quiz.js?v=7"></script>
-  <section class="section svc-block">
-    <div class="container-narrow">
-      <div class="reveal">
-        <h2 class="svc-h2">Who We Help</h2>
-        <ul class="svc-ul"><li>Owners who expect to sell or transition within the next one to ten years</li><li>Owners who have received an unsolicited offer and don&rsquo;t know what the business is actually worth</li><li>Families where the business is most of the net worth and there is no plan if something happens first</li><li>Owners planning an internal transition &mdash; to children, to management, or to an ESOP</li><li>Owners who have already sold and now hold proceeds that have to last permanently</li></ul>
-      </div>
+<!-- ===== LISTS ===== -->
+<section class="section svc-block">
+  <div class="container-narrow">
+    <div class="reveal">
+      <h2 class="svc-h2">Who We Help</h2>
+      <ul class="svc-ul">
+        <li>Growing owners who want to know what their business is worth today and how to increase it</li>
+        <li>Founders and second-generation owners thinking about a transition in the next 3 to 10 years</li>
+        <li>Partners in professional service firms preparing for a buy-out or merger</li>
+        <li>Family businesses navigating a transfer to the next generation</li>
+        <li>Owners exploring an ESOP (Employee Stock Ownership Plan) or management buyout</li>
+      </ul>
     </div>
-  </section>
-  <section class="section svc-block">
-    <div class="container-narrow">
-      <div class="reveal">
-        <h2 class="svc-h2">Before, During and After</h2>
-        <ul class="svc-ul"><li><strong>Before</strong> &mdash; business valuation and value-gap analysis, readiness assessment, and the tax and estate work that only counts years out</li><li><strong>Before</strong> &mdash; entity and ownership structuring, key-employee retention, and pre-sale trust planning while it still qualifies</li><li><strong>During</strong> &mdash; one seat accountable to your family, alongside your investment banker, M&amp;A attorney and CPA</li><li><strong>During</strong> &mdash; modelling deal structures for what you actually net, not just the headline price</li><li><strong>After</strong> &mdash; a plan for proceeds that now have to support a family permanently</li><li><strong>After</strong> &mdash; the Family CFO relationship that continues once the transaction team has gone</li></ul>
-      </div>
-    </div>
-  </section>
-  <section class="section svc-block">
-    <div class="container-narrow">
-      <div class="reveal">
-        <h2 class="svc-h2">What We Don&rsquo;t Do</h2>
-        <ul class="svc-ul"><li>We don&rsquo;t broker the sale or represent you as an investment bank</li><li>We don&rsquo;t provide a certified appraisal or a fairness opinion</li><li>We don&rsquo;t give legal or tax advice &mdash; we work with the attorneys and CPAs who do</li><li>We don&rsquo;t disappear at closing, which is when most of the advisory team does</li></ul>
-      </div>
-    </div>
-  </section>
-  <section class="section svc-block" id="faq">
-    <div class="container-narrow">
-      <div class="reveal">
-        <h2 class="svc-h2">Frequently Asked Questions</h2>
-        <div class="faqs"><details class="faq"><summary>What is a CEPA?</summary><p>Certified Exit Planning Advisor &mdash; a credential from the Exit Planning Institute focused on preparing a business and its owner for a transition, covering value growth, readiness, and the personal and financial planning around a sale.</p></details><details class="faq"><summary>How early should we start?</summary><p>Most meaningful tax and estate planning has to be in place well before a letter of intent. Three to five years gives real room; one year still helps; after a signed LOI the options narrow sharply.</p></details><details class="faq"><summary>Is your valuation an appraisal?</summary><p>No. Our business valuation and exit planning work is educational and planning in nature. It is not an appraisal, a fairness opinion, or a solicitation to buy or sell a business.</p></details><details class="faq"><summary>What if I&rsquo;m not sure I want to sell?</summary><p>That is the usual starting point. Understanding what the business is worth, and what would have to be true to sell it well, is useful whether or not you ever do.</p></details></div>
-      </div>
-    </div>
-  </section>
+  </div>
+</section>
 
+<section class="section svc-block">
+  <div class="container-narrow">
+    <div class="reveal">
+      <h2 class="svc-h2">Areas We Cover</h2>
+      <ul class="svc-ul">
+        <li>Regular business value check-ups, with your wealth gap and value gap measured over time</li>
+        <li>Value-building advice, coordinated with business advisory, M&amp;A and valuation partners</li>
+        <li>Protecting the business against the 5 D&rsquo;s: buy-sell planning, key person coverage and continuity planning</li>
+        <li>Transition options analysis: family, partners, ESOP, management buyout, or strategic/financial buyer</li>
+        <li>Tax-efficient sale structuring &mdash; asset vs. stock sale, installment sales, F-reorganizations, QSBS planning</li>
+        <li>Charitable strategies (CRT, CLT, DAF) to soften the tax impact of a large liquidity event</li>
+        <li>Post-exit wealth, tax, and lifestyle planning &mdash; often the most important conversation owners postpone</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section svc-block">
+  <div class="container-narrow">
+    <div class="reveal">
+      <h2 class="svc-h2">Why Owners Start with Us</h2>
+      <ul class="svc-ul">
+        <li>We connect the value of your business to your personal wealth plan, so both move in the same direction</li>
+        <li>We focus on the financial and wealth side, then bring in business advisory, M&amp;A, legal, and CPA partners as needed</li>
+        <li>We model your post-sale lifestyle and required portfolio income before you set a price expectation</li>
+        <li>We have walked clients through every common exit path and many uncommon ones</li>
+        <li>We&rsquo;re paid by you &mdash; not on a commission from the eventual sale</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section svc-block" id="faq">
+  <div class="container-narrow">
+    <div class="reveal">
+      <h2 class="svc-h2">Frequently Asked Questions</h2>
+      <div class="faqs">
+        <details class="faq"><summary>Why should I know my business value if I&rsquo;m not planning to sell?</summary><p>Because the number drives decisions you are already making. What the business is worth, and what moves that number, tells you where to invest, who to hire, how much risk the family is carrying, and whether you could step back if you had to. It is also the figure your estate plan, your insurance and your retirement projection quietly depend on.</p></details>
+        <details class="faq"><summary>How often should I check my business value?</summary><p>Annually is a reasonable rhythm for most owners, the same way you would glance at what your home is worth. More often if the business is growing quickly, if ownership is changing, or if a transition is within a few years. The point is the trend, not a single snapshot.</p></details>
+        <details class="faq"><summary>When should I start succession planning?</summary><p>Earlier than feels necessary. Most of the tax and estate work that changes the outcome has to be in place well before a letter of intent. Three to five years gives real room, one year still helps, and after a signed LOI the options narrow sharply.</p></details>
+        <details class="faq"><summary>What is a QSBS exclusion?</summary><p>Qualified Small Business Stock is a provision in the federal tax code that can exclude a portion of the gain on the sale of qualifying C corporation stock, subject to holding periods and other requirements. Whether it applies depends on entity type, timing and facts specific to your business, so it is a conversation for your CPA and attorney. We raise it early because eligibility is often decided years before a sale.</p></details>
+        <details class="faq"><summary>Should I sell to my employees or to a third party?</summary><p>It depends on what you are optimising for. A third-party sale usually produces the highest headline price and the cleanest break. An internal transition, to management or through an ESOP, tends to protect the culture and the team, often at a lower price paid over time. We model both against the income you will actually need afterward, which is usually what settles it.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bv-sec" style="padding-top:0;">
+  <div class="container-narrow">
+    <p class="bv-foot-notes">
+      <sup>1</sup> Christopher M. Snider, <em>Walking to Destiny</em>, 2nd Edition, 2023. &nbsp;
+      <sup>2</sup> Exit Planning Institute&reg; National State of Owner Readiness Report&trade;, 2023. &nbsp;
+      <sup>3</sup> &ldquo;85% of Small Business Owners Work During Vacation Time,&rdquo; fool.com, Feb. 4, 2023. &nbsp;
+      <sup>4</sup> Wealth gap and value gap examples are hypothetical, adapted from <em>Walking to Destiny</em>, 2nd Edition, and do not represent any specific client or business.
+    </p>
+  </div>
+</section>
+
+<!-- ===== CLOSING CTA ===== -->
 <section class="section" style="padding-top:24px;">
-    <div class="container" style="text-align:center;">
-      <div class="reveal" style="max-width:640px;margin:0 auto;">
-        <p class="eyebrow" style="display:block;margin-bottom:16px;">Ready to Talk?</p>
-        <h2 class="heading" style="font-size:32px;color:#2a221a;margin:0 0 16px;">Let&apos;s start the conversation.</h2>
-        <p style="color:rgba(42,34,26,0.78);font-size:17px;line-height:1.7;margin:0 0 28px;">Every plan begins with a complimentary, no-obligation conversation about your goals.</p>
-        <a class="btn-gold" href="../contact.html" style="height:44px;padding:0 28px;">Schedule a Consultation</a>
-      </div>
+  <div class="container" style="text-align:center;">
+    <div class="reveal" style="max-width:640px;margin:0 auto;">
+      <p class="eyebrow" style="display:block;margin-bottom:16px;">Your Business Is Worth Knowing</p>
+      <h2 class="heading" style="font-size:32px;color:#2a221a;margin:0 0 16px;">Let&rsquo;s see where you stand.</h2>
+      <p style="color:rgba(42,34,26,0.78);font-size:17px;line-height:1.7;margin:0 0 28px;">Every plan begins with a complimentary, no-obligation conversation about your business and your goals.</p>
+      <a class="btn-gold bv-cta" href="../contact.html">Schedule a Business Value Check-Up</a>
     </div>
-  </section>
+  </div>
+</section>
+
 <section class="section" style="padding: 32px 0; background: #f0e8d8; border-top: 1px solid rgba(42,34,26,0.12);">
     <div class="container">
       <div style="max-width: 1120px; margin: 0 auto; font-size: 14px; line-height: 1.65; color: rgba(42,34,26,0.78); display: flex; flex-direction: column; gap: 12px;">
+        <p style="margin:0;">Business valuation and exit planning services are educational and planning in nature. They are not an appraisal, a fairness opinion, or a solicitation to buy or sell a business.</p>
         <p style="margin:0;">My 360 Wealth Management Group, Global Retirement Partners and LPL Financial do not provide tax or legal advice. Please consult your tax advisor or attorney for guidance specific to your situation.</p>
         <p style="margin:0;">LPL Financial representatives offer access to Trust Services through The Private Trust Company N.A. an affiliate of LPL Financial.</p>
-        <p style="margin:0;">Investing in mutual funds involves risk, including possible loss of principal. Fund value will fluctuate with market conditions and it may not achieve its investment objective.</p>
-        <p style="margin:0;">Investing in ETFs involves risk, including possible loss of principal, as well as risks related to diversification, trading interruptions, and tracking accuracy. Their market value will fluctuate and may trade above or below their net asset value (NAV), and upon redemption, ETF shares may be worth more or less than their original cost.</p>
         <p style="margin:0;">Investing involves risk, including possible loss of principal. There is no guarantee that the views or strategies discussed will be suitable for all investors, achieve desired results, or protect against loss. Investors should consult a financial professional to determine what may be appropriate for their situation.</p>
       </div>
     </div>
   </section>
 </main>
+
 
 <!-- Footer -->
 <div id="site-footer"></div>
