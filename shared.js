@@ -296,7 +296,7 @@
   .dropdown-col a { font-size: 14px; }
   .dropdown-head { font-size: 12px; }
   .footer-links a, .footer-brand p, .footer-contact p, .footer-contact a { font-size: 14px; }
-  .site-footer h4 { font-size: 14px; }
+  #site-footer h4 { font-size: 14px; }
   /* Tighter footer link lists — the Services column runs long, and the old
      22.5px line-height plus 5px padding plus 8px gap made the footer ~1300px tall. */
   .footer-links { gap: 1px; }
