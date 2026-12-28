@@ -380,7 +380,7 @@
   .topbar-meta { font-size: 16px !important; }
 
   /* top bar utility links sit one step down the ladder */
-  .topbar-portals, .btn-gold.topbar-cta { font-size: 12px !important; }
+  .topbar-portals, .btn-gold.topbar-cta { font-size: 15px !important; }
 
   /* uppercase labels: 12px is legible at this tracking and any larger
      breaks the nav and footer column widths */
