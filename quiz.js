@@ -12,13 +12,13 @@
   .qz-wrap{max-width:760px;margin:0 auto;padding:0 24px}\
   .qz-head{margin-bottom:26px}\
   .qz-k{margin:0 0 10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7d5f22;font-weight:700}\
-  .qz-head h2{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(26px,3.6vw,36px);line-height:1.18;color:#2a221a;margin:0 0 12px}\
+  .qz-head h2{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(28px,3.6vw,36px);line-height:1.18;color:#2a221a;margin:0 0 12px}\
   .qz-head p{margin:0;font-size:14px;line-height:1.7;color:rgba(42,34,26,.72)}\
   .qz-bar{height:3px;background:rgba(42,34,26,.12);margin:26px 0 30px}\
   .qz-bar span{display:block;height:100%;width:0;background:#a07b32;transition:width .4s cubic-bezier(.22,1,.36,1)}\
   .qz-step{display:none}.qz-step.on{display:block}\
   .qz-count{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7d5f22;font-weight:700;margin:0 0 10px}\
-  .qz-q{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(22px,3vw,29px);line-height:1.24;color:#2a221a;margin:0 0 8px}\
+  .qz-q{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(22px,3vw,28px);line-height:1.24;color:#2a221a;margin:0 0 8px}\
   .qz-help{margin:0 0 20px;font-size:14px;line-height:1.65;color:rgba(42,34,26,.66)}\
   .qz-opts{display:grid;gap:10px}\
   .qz-opt{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1px solid rgba(42,34,26,.14);padding:15px 18px;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s,background .2s}\
@@ -38,7 +38,7 @@
   .qz-res{display:none}.qz-res.on{display:block}\
   .qz-verdict{background:#17130f;color:#f3eee2;padding:30px 32px}\
   .qz-score{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c9a974;font-weight:700;margin:0 0 10px}\
-  .qz-verdict h3{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(24px,3.2vw,31px);line-height:1.2;margin:0 0 12px}\
+  .qz-verdict h3{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(22px,3.2vw,28px);line-height:1.2;margin:0 0 12px}\
   .qz-verdict p{margin:0;font-size:14px;line-height:1.72;color:rgba(243,238,226,.78)}\
   .qz-gaps{background:#fff;border:1px solid rgba(42,34,26,.13);padding:24px 28px;margin-top:14px}\
   .qz-gaps h4{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:18px;margin:0 0 12px;color:#2a221a}\
