@@ -533,10 +533,10 @@
   .bv-lede,.bv-sub{font-size:14px;line-height:1.75;color:rgba(42,34,26,.78);margin:0 0 22px;max-width:62ch}
   .bv-sub.dk{color:var(--cream-50)}
   .bv-sec{color:#2a221a}
-  .bv-band{background:#f6f1e6}
+  .bv-band{background:#fffaf0}
 
   /* hero */
-  .bv-hero{background:#fdfaf3;padding:52px 0 56px;border-bottom:1px solid rgba(42,34,26,.1)}
+  .bv-hero{background:#fffaf0;padding:52px 0 56px;border-bottom:1px solid rgba(42,34,26,.1)}
   .bv-hero-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:44px;align-items:center}
   .bv-hero-copy{display:flex;gap:24px}
   .bv-rule{flex:0 0 3px;background:linear-gradient(#a07b32,rgba(160,123,50,.15));border-radius:2px}
@@ -583,7 +583,7 @@
   .bv-note{margin:12px 0 0;font-size:12px;color:rgba(42,34,26,.5)}
 
   /* five stages */
-  .bv-dark{background:#17130f;padding:76px 0}
+  .bv-dark{background:#110f0d;padding:76px 0}
   .bv-dark-foot{margin:34px 0 0;font-size:14px;line-height:1.6;color:var(--cream-30);border-top:1px solid rgba(243,238,226,.1);padding-top:18px}
   .bv-stages{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end;margin-top:28px}
   .bv-bars{display:flex;align-items:flex-end;gap:14px;height:240px}
@@ -637,6 +637,35 @@
   }
 </style>
 <style>sup,sub{font-size:12px;line-height:0}</style>
+
+<style>
+/* tighter vertical rhythm */
+#top .section{padding:76px 0}
+#top .bv-hero{padding:44px 0 48px}
+#top .bv-dark{padding:62px 0}
+@media(max-width:900px){#top .section{padding:54px 0}#top .bv-dark{padding:48px 0}}
+/* check-up sub on one line at desktop */
+@media(min-width:1000px){.bv-sub1{max-width:none;white-space:nowrap}}
+/* Who We Help */
+.bv-who{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.bv-who .i{background:#fff;border:1px solid rgba(42,34,26,.11);border-top:3px solid #a07b32;padding:20px 20px 22px}
+.bv-who h3{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:18px;margin:0 0 7px;color:#2a221a;line-height:1.25}
+.bv-who p{margin:0;font-size:14px;line-height:1.6;color:rgba(42,34,26,.78)}
+/* Areas We Cover */
+.bv-areas{background:#ede3d0}
+.bv-cov{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-top:26px}
+.bv-cov .i{display:flex;gap:13px;background:#fffaf0;border:1px solid rgba(42,34,26,.1);padding:16px 18px}
+.bv-cov .d{flex:0 0 7px;height:7px;margin-top:8px;background:#a07b32;border-radius:50%}
+.bv-cov h3{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:18px;margin:0 0 5px;color:#2a221a;line-height:1.25}
+.bv-cov p{margin:0;font-size:14px;line-height:1.6;color:rgba(42,34,26,.78)}
+/* Why Owners Start with Us */
+.bv-why{margin-top:26px;border-top:1px solid rgba(42,34,26,.14)}
+.bv-why .i{display:flex;gap:20px;align-items:baseline;padding:17px 2px;border-bottom:1px solid rgba(42,34,26,.14)}
+.bv-why .n{flex:0 0 42px;font-family:var(--font-heading),Georgia,serif;font-size:28px;font-weight:400;color:#a07b32;line-height:1}
+.bv-why p{margin:0;font-size:14px;line-height:1.65;color:rgba(42,34,26,.82)}
+@media(max-width:900px){.bv-who{grid-template-columns:1fr 1fr}.bv-cov{grid-template-columns:1fr}}
+@media(max-width:600px){.bv-who{grid-template-columns:1fr}.bv-why .n{flex:0 0 32px;font-size:22px}}
+</style>
 </head>
 <body>
 <div id="site-nav"></div>
@@ -790,7 +819,7 @@
 </section>
 
 <!-- ===== THE 4 Cs ===== -->
-<section class="section bv-sec bv-band">
+<section class="section bv-sec">
   <div class="container-narrow">
     <div class="reveal">
       <p class="bv-kicker">Where Value Lives</p>
@@ -808,12 +837,12 @@
 </section>
 
 <!-- ===== CHECK-UP ===== -->
-<section class="section bv-sec">
+<section class="section bv-sec bv-band">
   <div class="container-narrow">
     <div class="reveal">
       <p class="bv-kicker">Where to Start</p>
       <h2 class="bv-h2">Your Business Value Check-Up.</h2>
-      <p class="bv-sub">One conversation to see where you stand today. No pressure, and no need to be thinking about selling.</p>
+      <p class="bv-sub bv-sub1">One conversation to see where you stand today. No pressure, and no need to be thinking about selling.</p>
       <div class="bv-checkup">
         <div class="bv-walk">
           <h3>What you&rsquo;ll walk away with</h3>
@@ -846,45 +875,45 @@
   <div class="container-narrow">
     <div class="reveal">
       <h2 class="svc-h2">Who We Help</h2>
-      <ul class="svc-ul">
-        <li>Growing owners who want to know what their business is worth today and how to increase it</li>
-        <li>Founders and second-generation owners thinking about a transition in the next 3 to 10 years</li>
-        <li>Partners in professional service firms preparing for a buy-out or merger</li>
-        <li>Family businesses navigating a transfer to the next generation</li>
-        <li>Owners exploring an ESOP (Employee Stock Ownership Plan) or management buyout</li>
-      </ul>
+      <div class="bv-who">
+        <div class="i"><h3>Growing owners</h3><p>Who want to know what the business is worth today, and how to increase it.</p></div>
+        <div class="i"><h3>Founders and second-generation owners</h3><p>Thinking about a transition in the next 3 to 10 years.</p></div>
+        <div class="i"><h3>Professional service partners</h3><p>Preparing for a buy-out or a merger.</p></div>
+        <div class="i"><h3>Family businesses</h3><p>Navigating a transfer to the next generation.</p></div>
+        <div class="i"><h3>ESOP and management buyouts</h3><p>Owners exploring employee ownership or a sale to their own team.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section svc-block">
+<section class="section svc-block bv-areas">
   <div class="container-narrow">
     <div class="reveal">
       <h2 class="svc-h2">Areas We Cover</h2>
-      <ul class="svc-ul">
-        <li>Regular business value check-ups, with your wealth gap and value gap measured over time</li>
-        <li>Value-building advice, coordinated with business advisory, M&amp;A and valuation partners</li>
-        <li>Protecting the business against the 5 D&rsquo;s: buy-sell planning, key person coverage and continuity planning</li>
-        <li>Transition options analysis: family, partners, ESOP, management buyout, or strategic/financial buyer</li>
-        <li>Tax-efficient sale structuring &mdash; asset vs. stock sale, installment sales, F-reorganizations, QSBS planning</li>
-        <li>Charitable strategies (CRT, CLT, DAF) to soften the tax impact of a large liquidity event</li>
-        <li>Post-exit wealth, tax, and lifestyle planning &mdash; often the most important conversation owners postpone</li>
-      </ul>
+      <div class="bv-cov">
+        <div class="i"><span class="d"></span><div><h3>Value check-ups</h3><p>Regular business value check-ups, with your wealth gap and value gap measured over time.</p></div></div>
+        <div class="i"><span class="d"></span><div><h3>Value building</h3><p>Advice on growing the multiple, coordinated with business advisory, M&amp;A and valuation partners.</p></div></div>
+        <div class="i"><span class="d"></span><div><h3>Protecting the business</h3><p>The 5 D&rsquo;s: buy-sell planning, key person coverage and continuity planning.</p></div></div>
+        <div class="i"><span class="d"></span><div><h3>Transition options</h3><p>Family, partners, ESOP, management buyout, or a strategic or financial buyer.</p></div></div>
+        <div class="i"><span class="d"></span><div><h3>Tax-efficient sale structuring</h3><p>Asset vs. stock sale, installment sales, F-reorganizations and QSBS planning.</p></div></div>
+        <div class="i"><span class="d"></span><div><h3>Charitable strategies</h3><p>CRT, CLT and DAF structures to soften the tax impact of a large liquidity event.</p></div></div>
+        <div class="i"><span class="d"></span><div><h3>Post-exit planning</h3><p>Wealth, tax and lifestyle planning, often the conversation owners postpone longest.</p></div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section svc-block">
+<section class="section svc-block bv-band">
   <div class="container-narrow">
     <div class="reveal">
       <h2 class="svc-h2">Why Owners Start with Us</h2>
-      <ul class="svc-ul">
-        <li>We connect the value of your business to your personal wealth plan, so both move in the same direction</li>
-        <li>We focus on the financial and wealth side, then bring in business advisory, M&amp;A, legal, and CPA partners as needed</li>
-        <li>We model your post-sale lifestyle and required portfolio income before you set a price expectation</li>
-        <li>We have walked clients through every common exit path and many uncommon ones</li>
-        <li>We&rsquo;re paid by you &mdash; not on a commission from the eventual sale</li>
-      </ul>
+      <div class="bv-why">
+        <div class="i"><span class="n">01</span><p>We connect the value of your business to your personal wealth plan, so both move in the same direction.</p></div>
+        <div class="i"><span class="n">02</span><p>We focus on the financial and wealth side, then bring in business advisory, M&amp;A, legal and CPA partners as needed.</p></div>
+        <div class="i"><span class="n">03</span><p>We model your post-sale lifestyle and the portfolio income it requires before you set a price expectation.</p></div>
+        <div class="i"><span class="n">04</span><p>We have walked clients through every common exit path, and a good many uncommon ones.</p></div>
+        <div class="i"><span class="n">05</span><p>We are paid by you, not on a commission from the eventual sale.</p></div>
+      </div>
     </div>
   </div>
 </section>
