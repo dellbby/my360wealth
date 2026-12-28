@@ -11,13 +11,13 @@
   #quiz-mount{background:#f0e8d8;padding:52px 0}\
   .qz-wrap{max-width:760px;margin:0 auto;padding:0 24px}\
   .qz-head{margin-bottom:26px}\
-  .qz-k{margin:0 0 10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7d5f22;font-weight:700}\
+  .qz-k{margin:0 0 10px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#7d5f22;font-weight:700}\
   .qz-head h2{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(26px,3.6vw,36px);line-height:1.18;color:#2a221a;margin:0 0 12px}\
   .qz-head p{margin:0;font-size:16px;line-height:1.7;color:rgba(42,34,26,.72)}\
   .qz-bar{height:3px;background:rgba(42,34,26,.12);margin:26px 0 30px}\
   .qz-bar span{display:block;height:100%;width:0;background:#a07b32;transition:width .4s cubic-bezier(.22,1,.36,1)}\
   .qz-step{display:none}.qz-step.on{display:block}\
-  .qz-count{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7d5f22;font-weight:700;margin:0 0 10px}\
+  .qz-count{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#7d5f22;font-weight:700;margin:0 0 10px}\
   .qz-q{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(22px,3vw,29px);line-height:1.24;color:#2a221a;margin:0 0 8px}\
   .qz-help{margin:0 0 20px;font-size:16px;line-height:1.65;color:rgba(42,34,26,.66)}\
   .qz-opts{display:grid;gap:10px}\
@@ -37,11 +37,11 @@
   .qz-hint{margin-left:auto;font-size:14px;color:rgba(42,34,26,.5)}\
   .qz-res{display:none}.qz-res.on{display:block}\
   .qz-verdict{background:#17130f;color:#f3eee2;padding:30px 32px}\
-  .qz-score{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c9a974;font-weight:700;margin:0 0 10px}\
+  .qz-score{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#c9a974;font-weight:700;margin:0 0 10px}\
   .qz-verdict h3{font-family:var(--font-heading),Georgia,serif;font-weight:400;font-size:clamp(24px,3.2vw,31px);line-height:1.2;margin:0 0 12px}\
   .qz-verdict p{margin:0;font-size:16px;line-height:1.72;color:rgba(243,238,226,.78)}\
   .qz-gaps{background:#fff;border:1px solid rgba(42,34,26,.13);padding:24px 28px;margin-top:14px}\
-  .qz-gaps h4{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:19px;margin:0 0 12px;color:#2a221a}\
+  .qz-gaps h4{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:18px;margin:0 0 12px;color:#2a221a}\
   .qz-gaps ul{margin:0;padding:0;list-style:none}\
   .qz-gaps li{position:relative;padding:9px 0 9px 18px;font-size:16px;line-height:1.62;color:rgba(42,34,26,.75);border-top:1px solid rgba(42,34,26,.08)}\
   .qz-gaps li:first-child{border-top:0}\
@@ -54,14 +54,14 @@
   .qz-again{margin-top:22px;font:inherit;font-size:14px;color:rgba(42,34,26,.55);background:none;border:0;cursor:pointer;border-bottom:1px solid rgba(42,34,26,.2);padding:4px 2px}\
   .qz-priv{margin-top:22px;font-size:14px;line-height:1.65;color:rgba(42,34,26,.5)}\
   .qz-lead{margin-top:18px;background:#fff;border:1px solid rgba(42,34,26,.13);padding:24px 28px}\
-  .qz-lead h4{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:19px;margin:0 0 6px;color:#2a221a}\
-  .qz-lead-sub{margin:0 0 16px;font-size:15px;line-height:1.6;color:rgba(42,34,26,.66)}\
+  .qz-lead h4{font-family:var(--font-heading),Georgia,serif;font-weight:500;font-size:18px;margin:0 0 6px;color:#2a221a}\
+  .qz-lead-sub{margin:0 0 16px;font-size:14px;line-height:1.6;color:rgba(42,34,26,.66)}\
   .qz-f{margin-bottom:12px}\
-  .qz-f label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7d5f22;margin-bottom:6px}\
+  .qz-f label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7d5f22;margin-bottom:6px}\
   .qz-f label span{color:#a07b32}\
   .qz-f input{width:100%;font:inherit;font-size:16px;color:#2a221a;background:#fffaf0;border:1px solid rgba(42,34,26,.18);padding:12px 14px}\
   .qz-f input:focus{outline:2px solid #a07b32;outline-offset:1px;background:#fff}\
-  .qz-err{margin:4px 0 12px;font-size:15px;line-height:1.5;color:#8c2f1d}\
+  .qz-err{margin:4px 0 12px;font-size:14px;line-height:1.5;color:#8c2f1d}\
   .qz-sent h4{margin-bottom:8px}\
   .qz-sent p{margin:0;font-size:16px;line-height:1.7;color:rgba(42,34,26,.75)}';
 

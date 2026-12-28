@@ -197,16 +197,16 @@
 
   /* Services dropdown */
   .nav-item.has-dropdown { position: relative; display: inline-flex; align-items: center; }
-  .nav-item .nav-trigger { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); text-transform: uppercase; font-size: 13px; letter-spacing: 0.06em; transition: color 0.3s; }
+  .nav-item .nav-trigger { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); text-transform: uppercase; font-size: 14px; letter-spacing: 0.06em; transition: color 0.3s; }
   .nav-item .nav-trigger:hover, .nav-item:hover .nav-trigger, .nav-item:focus-within .nav-trigger { color: var(--cream); }
   .nav-item .caret { transition: transform 0.25s; }
   .nav-item:hover .caret, .nav-item:focus-within .caret { transform: rotate(180deg); }
     /* Slim single-column dropdown variant */
   .dropdown.dropdown-sm { min-width: 220px; grid-template-columns: 1fr; padding: 10px 14px; gap: 0; }
   .dropdown.dropdown-practices { min-width: 300px; padding: 14px 18px; }
-  .dropdown.dropdown-practices .dropdown-col a { padding: 7px 0; font-size: 13.5px; }
+  .dropdown.dropdown-practices .dropdown-col a { padding: 7px 0; font-size: 14px; }
   .dropdown.dropdown-sm .dropdown-col { gap: 2px; }
-  .dropdown.dropdown-sm .dropdown-col a { padding: 6px 0; font-size: 13px; }
+  .dropdown.dropdown-sm .dropdown-col a { padding: 6px 0; font-size: 14px; }
 
   .dropdown { --dd-x: -50%; position: absolute; top: 100%; left: 50%; transform: translate(var(--dd-x), 8px); min-width: 540px; max-width: calc(100vw - 24px); box-sizing: border-box; overflow-x: hidden; background: rgba(17,15,13,0.97); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.08); padding: 22px 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.25s, transform 0.25s, visibility 0s linear 0.25s; }
   .nav-item:hover .dropdown, .nav-item:focus-within .dropdown { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(var(--dd-x), 0); transition: opacity 0.25s, transform 0.25s; }
@@ -219,8 +219,8 @@
   
   
   .dropdown-col { display: flex; flex-direction: column; gap: 8px; }
-  .dropdown-head { font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); padding-bottom: 6px; border-bottom: 1px solid rgba(201,169,116,0.25); margin-bottom: 4px; }
-  .dropdown a { color: rgba(243,238,226,0.85); font-size: 13px; letter-spacing: 0; text-transform: none; padding: 4px 0; transition: color 0.2s; }
+  .dropdown-head { font-family: var(--font-heading); font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); padding-bottom: 6px; border-bottom: 1px solid rgba(201,169,116,0.25); margin-bottom: 4px; }
+  .dropdown a { color: rgba(243,238,226,0.85); font-size: 14px; letter-spacing: 0; text-transform: none; padding: 4px 0; transition: color 0.2s; }
   .dropdown a:hover { color: var(--gold); }
 
   /* Top utility bar (above main nav) */
@@ -228,7 +228,7 @@
   /* padding was 0, which cancelled .container's 24px gutter and left the
      BrokerCheck badge flush against the window edge, reading as cut off. */
   .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 100%; min-height: 0; padding: 0 24px; gap: 12px; flex-wrap: nowrap; }
-  .topbar-meta { display: none; align-items: center; gap: 14px; font-size: 12px; color: rgba(243,238,226,0.55); }
+  .topbar-meta { display: none; align-items: center; gap: 14px; font-size: 11px; color: rgba(243,238,226,0.55); }
   @media (min-width: 768px) { .topbar-meta { display: flex; } }
   .topbar-link { display: inline-flex; align-items: center; gap: 6px; color: rgba(243,238,226,0.55); transition: color 0.2s; }
   .topbar-link:hover { color: var(--cream); }
@@ -243,7 +243,7 @@
   @media (max-width: 430px) {
     .container.topbar-inner { padding-left: 14px; padding-right: 14px; gap: 8px; }
     .bc-badge img { height: 18px; }
-    .topbar-portals { font-size: 10px; letter-spacing: 0.06em; }
+    .topbar-portals { font-size: 11px; letter-spacing: 0.06em; }
   }
   /* Push main nav down to clear the top bar */
   .nav { top: 42px !important; }
@@ -257,7 +257,7 @@
   @media (min-width: 1100px) { .logo-img { height: 88px; } .nav.scrolled .logo-img { height: 50px; } }
 
   /* Compliance bar (FINRA BrokerCheck) — static, scrolls with the page */
-  .compliance-bar { position: relative; z-index: 52; background: #0a0907; border-bottom: 1px solid rgba(255,255,255,0.05); padding: 7px 0; text-align: center; font-size: 12px; color: #d9d3c4; line-height: 1.4; }
+  .compliance-bar { position: relative; z-index: 52; background: #0a0907; border-bottom: 1px solid rgba(255,255,255,0.05); padding: 7px 0; text-align: center; font-size: 11px; color: #d9d3c4; line-height: 1.4; }
   .compliance-bar a { color: #c9a974; text-decoration: underline; }
   .compliance-bar a:hover { color: #d8bb8a; }
 
@@ -267,35 +267,35 @@
   .portal-close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; color: rgba(243,238,226,0.78); background: none; border: none; cursor: pointer; transition: color 0.2s; }
   .portal-close:hover { color: #f3eee2; }
   .portal-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 28px; }
-  .portal-tab { padding: 14px 8px; background: none; border: 1px solid transparent; color: rgba(243,238,226,0.5); font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase; cursor: pointer; transition: color 0.2s, border-color 0.2s; font-family: inherit; }
+  .portal-tab { padding: 14px 8px; background: none; border: 1px solid transparent; color: rgba(243,238,226,0.5); font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; cursor: pointer; transition: color 0.2s, border-color 0.2s; font-family: inherit; }
   .portal-tab.active { color: #c9a974; border-color: #c9a974; }
   .portal-panel { display: none; }
   .portal-panel.active { display: block; }
   .portal-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
   .portal-link { grid-column: span 3; }
   @media (min-width: 600px) { .portal-link { grid-column: span 2; } .portal-link.portal-wide, #portalPanel-k401 .portal-link { grid-column: span 3; } }
-  .portal-link { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px; border: 1px solid rgba(255,255,255,0.1); color: #f3eee2; text-decoration: none; font-size: 15px; transition: border-color 0.2s, background 0.2s, color 0.2s; }
+  .portal-link { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px; border: 1px solid rgba(255,255,255,0.1); color: #f3eee2; text-decoration: none; font-size: 14px; transition: border-color 0.2s, background 0.2s, color 0.2s; }
   .portal-link:hover { border-color: rgba(201,169,116,0.5); background: rgba(201,169,116,0.05); color: #c9a974; }
   .portal-link svg { color: rgba(243,238,226,0.5); transition: color 0.2s; }
   .portal-link:hover svg { color: #c9a974; }
   /* fixed box + contain: each trimmed wordmark fills the box on its longer axis */
   .portal-logo { width: 200px; height: 76px; object-fit: contain; object-position: left center; display: block; }
-  .portal-logo-text { height: 76px; display: flex; align-items: center; font-size: 17px; letter-spacing: 0.02em; color: #f3eee2; }
+  .portal-logo-text { height: 76px; display: flex; align-items: center; font-size: 16px; letter-spacing: 0.02em; color: #f3eee2; }
   /* Client Login: the two primary platforms lead, the custodians sit under them */
   #portalPanel-client .portal-link.portal-wide { padding: 26px 28px; }
   #portalPanel-client .portal-link.portal-wide .portal-logo { width: 270px; height: 104px; }
-  #portalPanel-client .portal-link.portal-wide .portal-logo-text { height: 104px; font-size: 21px; }
+  #portalPanel-client .portal-link.portal-wide .portal-logo-text { height: 104px; font-size: 22px; }
   #portalPanel-client .portal-link:not(.portal-wide) { padding: 13px 16px; }
   #portalPanel-client .portal-link:not(.portal-wide) .portal-logo { width: 155px; height: 60px; }
   #portalPanel-client .portal-link:not(.portal-wide) .portal-logo-text { height: 60px; font-size: 14px; }
   .portal-link:hover .portal-logo-text { color: #c9a974; }
 
   /* Legibility floor for the injected header and footer */
-  .topbar-portals, .btn-gold.topbar-cta { font-size: 13px; }
+  .topbar-portals, .btn-gold.topbar-cta { font-size: 14px; }
   .nav-links a { font-size: 14px; }
-  .dropdown-col a { font-size: 15px; }
-  .dropdown-head { font-size: 12px; }
-  .footer-links a, .footer-brand p, .footer-contact p, .footer-contact a { font-size: 15px; }
+  .dropdown-col a { font-size: 14px; }
+  .dropdown-head { font-size: 11px; }
+  .footer-links a, .footer-brand p, .footer-contact p, .footer-contact a { font-size: 14px; }
   /* Tighter footer link lists — the Services column runs long, and the old
      22.5px line-height plus 5px padding plus 8px gap made the footer ~1300px tall. */
   .footer-links { gap: 1px; }
@@ -312,13 +312,13 @@
     .footer-links-2col { display: block; column-count: 2; column-gap: 26px; }
     .footer-links-2col a { break-inside: avoid; }
   }
-  .footer-head { font-size: 12px; }
-  .footer-bottom, .footer-disc { font-size: 13px; line-height: 1.65; }
-  .portal-link .portal-logo-text { font-size: 15px; }
-  .portal-note { color: rgba(243,238,226,0.55); font-size: 12px; line-height: 1.6; margin: 24px 0 0; }
+  .footer-head { font-size: 11px; }
+  .footer-bottom, .footer-disc { font-size: 14px; line-height: 1.65; }
+  .portal-link .portal-logo-text { font-size: 14px; }
+  .portal-note { color: rgba(243,238,226,0.55); font-size: 11px; line-height: 1.6; margin: 24px 0 0; }
 
   /* Services dropdown — View All footer */
-  .dropdown-foot { grid-column: 1 / -1; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(201,169,116,0.25); display: flex; align-items: center; justify-content: flex-end; gap: 6px; color: var(--gold) !important; font-size: 12px !important; letter-spacing: 0.18em !important; text-transform: uppercase !important; font-weight: 500; transition: color 0.2s; }
+  .dropdown-foot { grid-column: 1 / -1; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(201,169,116,0.25); display: flex; align-items: center; justify-content: flex-end; gap: 6px; color: var(--gold) !important; font-size: 11px !important; letter-spacing: 0.18em !important; text-transform: uppercase !important; font-weight: 500; transition: color 0.2s; }
   .dropdown-foot:hover { color: var(--gold-light) !important; }
   .dropdown-foot span { font-size: 14px; }
 
@@ -333,7 +333,7 @@
      with a visible space between each disclosure block. */
   .disclaimers { gap: 12px; font-size: 14px; line-height: 1.6; color: rgba(243,238,226,0.7); }
   .disclaimers p { margin: 0; }
-  .disclaimers .meta { font-size: 12px; }
+  .disclaimers .meta { font-size: 11px; }
 
   /* Mobile menu: allow scrolling so the Schedule button + contact info are always reachable on short screens */
   .menu-overlay { overflow-y: auto; -webkit-overflow-scrolling: touch; }
@@ -342,7 +342,7 @@
   /* Hamburger button a touch larger */
   .nav-mobile .icon-btn { width: 46px; height: 46px; }
   /* Menu items: slightly smaller type so every label stays on one line */
-  .menu-links a { font-size: 15px; letter-spacing: 0.05em; white-space: nowrap; }
+  .menu-links a { font-size: 14px; letter-spacing: 0.05em; white-space: nowrap; }
   .menu-bottom { margin-top: auto; padding-bottom: max(40px, env(safe-area-inset-bottom)); }
   /* Mobile menu: phone number and email each stay on one line */
   .menu-meta { flex-wrap: wrap; gap: 10px 12px; }
@@ -380,7 +380,7 @@
 
   /* uppercase labels: 12px is legible at this tracking and any larger
      breaks the nav and footer column widths */
-  .dropdown-head, .footer-head, .dropdown-foot { font-size: 12px; letter-spacing: .16em; }
+  .dropdown-head, .footer-head, .dropdown-foot { font-size: 11px; letter-spacing: .16em; }
 </style>
 
 <script>
